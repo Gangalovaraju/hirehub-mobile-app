@@ -66,6 +66,28 @@ yarn-error.log
 # testing
 /coverage
 
+# Environment / secrets — NEVER commit
+.env
+.env.*
+.env.local
+
+# Android generated/signed files (keep only source, not builds)
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+*.apk
+*.aab
+
+# iOS generated
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+
+# TypeScript build info
+*.tsbuildinfo
+
 # Yarn
 .yarn/*
 !.yarn/patches
